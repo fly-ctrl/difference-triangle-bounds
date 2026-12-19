@@ -1,0 +1,7 @@
+PASS: n=31 certificate, ten column pairs
+j=1 n=1 M=11 S=11 missing=6
+j=2 n=6 M=61 S=336 missing=31
+j=3 n=31 M=311 S=8711 missing=156
+j=4 n=156 M=1561 S=219336 missing=781
+j=5 n=781 M=7811 S=5491211 missing=3906
+PASS: finite checks and recurrence examples
